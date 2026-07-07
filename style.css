@@ -1,0 +1,293 @@
+body{
+
+background:#f6faed;
+font-family:'Segoe UI',sans-serif;
+
+}
+
+
+
+/* NAVBAR */
+
+.navbar{
+
+background:#b9d27b;
+padding:15px;
+
+box-shadow:0 3px 15px #0002;
+
+}
+
+
+.navbar-brand{
+
+font-size:28px;
+font-weight:700;
+color:#27341c;
+
+}
+
+
+.nav-link{
+
+color:#27341c;
+
+}
+
+
+
+
+
+/* HERO */
+
+
+.hero{
+
+    min-height:500px;
+
+    padding:120px 20px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #b9d27b,
+    #e9f4d2
+    );
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+}
+
+
+.hero h1{
+
+    font-size:45px;
+
+    font-weight:800;
+
+    color:#30451c;
+
+    text-align:center;
+
+}
+
+
+.hero h2{
+
+    color:#536b25;
+
+    text-align:center;
+
+}
+
+
+.hero p{
+
+    text-align:center;
+
+}
+
+
+.btn{
+
+background:#536b25;
+
+color:white;
+
+padding:12px 30px;
+
+border-radius:30px;
+
+}
+
+
+
+/* CONTENIDO */
+
+
+.contenido{
+
+margin-top:50px;
+
+}
+
+
+
+.politica{
+
+padding:45px;
+
+border-radius:25px;
+
+border:none;
+
+}
+
+
+
+h3{
+
+margin-top:40px;
+
+color:#536b25;
+
+font-weight:700;
+
+}
+
+
+
+p,li{
+
+line-height:1.8;
+
+text-align:justify;
+
+}
+
+
+
+/* MENU */
+
+
+.menu{
+
+padding:25px;
+
+border-radius:20px;
+
+position:sticky;
+
+top:100px;
+
+}
+
+
+
+.menu a{
+
+display:block;
+
+padding:10px;
+
+text-decoration:none;
+
+color:#536b25;
+
+}
+
+
+
+
+/* BOX DATOS */
+
+
+.box{
+
+background:#f0f6df;
+
+padding:20px;
+
+margin:10px;
+
+border-radius:15px;
+
+font-weight:600;
+
+color:#536b25;
+
+}
+
+
+
+.box i{
+
+font-size:25px;
+
+margin-right:10px;
+
+}
+
+
+
+
+
+.contacto{
+
+margin-top:40px;
+
+padding:25px;
+
+background:#b9d27b;
+
+border-radius:20px;
+
+color:#27341c;
+
+text-align:center;
+
+}
+
+
+footer{
+
+    margin-top:60px;
+
+    padding:30px;
+
+    background:#536b25;
+
+    color:white;
+
+    text-align:center;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.logo{
+
+    width:130px;
+
+    height:130px;
+
+    background:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:0 auto 30px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 20px #0003;
+
+}
+
+
+.logo img{
+
+    width:85%;
+
+    height:85%;
+
+    object-fit:contain;
+
+}
