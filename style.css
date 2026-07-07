@@ -5,7 +5,10 @@ font-family:'Segoe UI',sans-serif;
 
 }
 
-
+.menu,
+.politica {
+    margin-bottom: 40px;
+}
 
 /* NAVBAR */
 
