@@ -5,13 +5,6 @@ font-family:'Segoe UI',sans-serif;
 
 }
 
-.menu,
-.politica {
-    margin-bottom: 40px;
-}
-
-/* NAVBAR */
-
 .navbar{
 
 background:#b9d27b;
@@ -21,28 +14,37 @@ box-shadow:0 3px 15px #0002;
 
 }
 
-
 .navbar-brand{
 
 font-size:28px;
 font-weight:700;
-color:#27341c;
+color:#fff;
 
 }
 
+.navbar-brand:hover{
+
+    color:#fff;
+
+}
+
+.navbar-toggler{
+
+    border: 0px solid white !important;
+}
+
+.navbar-toggler-icon{
+
+    filter: brightness(0) invert(1);
+
+}
 
 .nav-link{
 
-color:#27341c;
-
+color:white !important;
 }
 
-
-
-
-
 /* HERO */
-
 
 .hero{
 
@@ -67,7 +69,6 @@ color:#27341c;
 
 }
 
-
 .hero h1{
 
     font-size:45px;
@@ -80,7 +81,6 @@ color:#27341c;
 
 }
 
-
 .hero h2{
 
     color:#536b25;
@@ -89,13 +89,11 @@ color:#27341c;
 
 }
 
-
 .hero p{
 
     text-align:center;
 
 }
-
 
 .btn{
 
@@ -109,18 +107,34 @@ border-radius:30px;
 
 }
 
+.contacto a{
 
+    color:#536b25;
+    text-decoration:none;
+    font-weight:700;
 
-/* CONTENIDO */
+}
 
+.contacto a:hover{
+
+    color:#8ea84c;
+    text-decoration:underline;
+
+}
+
+.btn:hover{
+
+background:#b9d27b;
+
+color:white;
+
+}
 
 .contenido{
 
 margin-top:50px;
 
 }
-
-
 
 .politica{
 
@@ -132,8 +146,6 @@ border:none;
 
 }
 
-
-
 h3{
 
 margin-top:40px;
@@ -144,6 +156,10 @@ font-weight:700;
 
 }
 
+.menu,
+.politica {
+    margin-bottom: 40px;
+}
 
 
 p,li{
@@ -153,11 +169,6 @@ line-height:1.8;
 text-align:justify;
 
 }
-
-
-
-/* MENU */
-
 
 .menu{
 
@@ -171,8 +182,6 @@ top:100px;
 
 }
 
-
-
 .menu a{
 
 display:block;
@@ -184,12 +193,6 @@ text-decoration:none;
 color:#536b25;
 
 }
-
-
-
-
-/* BOX DATOS */
-
 
 .box{
 
@@ -207,8 +210,6 @@ color:#536b25;
 
 }
 
-
-
 .box i{
 
 font-size:25px;
@@ -216,10 +217,6 @@ font-size:25px;
 margin-right:10px;
 
 }
-
-
-
-
 
 .contacto{
 
@@ -237,12 +234,11 @@ text-align:center;
 
 }
 
-
 footer{
 
-    margin-top:60px;
+    margin-top:20px;
 
-    padding:30px;
+    padding:10px;
 
     background:#536b25;
 
@@ -283,7 +279,6 @@ footer{
     box-shadow:0 5px 20px #0003;
 
 }
-
 
 .logo img{
 
